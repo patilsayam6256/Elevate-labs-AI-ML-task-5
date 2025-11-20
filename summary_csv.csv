@@ -1,0 +1,17 @@
+Component,Metric,Value
+Dataset,Total Samples,"1,025"
+Dataset,Features,13
+Dataset,Classes,2 (Binary)
+Decision Tree,Test Accuracy,98.54%
+Decision Tree,Training Accuracy,100%
+Decision Tree,Optimal Depth,9
+Decision Tree,Precision (Disease),100%
+Random Forest,Test Accuracy,100%
+Random Forest,Trees Used,100
+Random Forest,Precision (Disease),100%
+Overfitting,Training Accuracy (Depth 9),100%
+Overfitting,Testing Accuracy (Depth 9),98.54%
+Features,Most Important (DT),Chest Pain (cp): 30%
+Features,Most Important (RF),Chest Pain (cp): 14%
+Validation,DT CV Mean Score,100%
+Validation,RF CV Mean Score,99.41%
